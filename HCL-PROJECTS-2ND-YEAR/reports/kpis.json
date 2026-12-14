@@ -1,0 +1,11 @@
+{
+  "headline_kpis": {
+    "total_tickets": 15000,
+    "closed_or_resolved_tickets": 14349,
+    "sla_breach_count": 5257,
+    "sla_breach_rate_pct": 36.64,
+    "avg_mttr_hrs": 23.96,
+    "fcr_rate_pct": 70.22,
+    "avg_csat_score": 3.52
+  }
+}

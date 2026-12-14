@@ -1,0 +1,11 @@
+issue,rule_applied,rows_affected
+Inconsistent department casing/whitespace,Standardized department names to Title Case,40
+Missing employee region,Replaced NaN values in region with 'Unknown',25
+Duplicate ticket_id rows,Removed exact duplicate ticket_id entries,120
+Inconsistent category casing/whitespace,Mapped category strings to canonical labels,250
+Inconsistent priority casing/whitespace,Standardized priority values to Title Case,160
+Missing ticket category,Imputed missing category using sub_category lookup,45
+Missing agent_id,Assigned missing agent_id to sentinel 'AGT-00',60
+Negative resolution duration,Swapped inverted created_at and resolved_at timestamps,35
+Closed tickets missing resolved_at,Reclassified status to 'In Progress',30
+Out-of-range csat_score,"Set csat_score outside [1.0, 5.0] to NaN",40

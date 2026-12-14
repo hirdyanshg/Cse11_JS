@@ -1,0 +1,6 @@
+test_id,test_name,status
+T01,Unique Primary Keys,PASS
+T02,No Missing Required Fields,PASS
+T03,Valid Value Ranges,PASS
+T04,Referential Integrity,PASS
+T05,Python vs SQL Parity,PASS
